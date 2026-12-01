@@ -48,11 +48,27 @@ import traceback
 from .Magnetic_declination_dialog import MagneticDeclinationDialog
 import os.path
 # IMPORT OTHER
-from datetime import *
+from datetime import date
 from . import geomag
 from .Magnetic_declination_functions import InitMagDecFunctions, UnloadMagDecFunctions
-from qgis.gui import *
-from qgis.core import *
+from qgis.gui import QgsMapToolEmitPoint, QgsRubberBand
+from qgis.core import (
+    Qgis,
+    QgsCoordinateReferenceSystem,
+    QgsCoordinateTransform,
+    QgsFeature,
+    QgsField,
+    QgsGeometry,
+    QgsPalLayerSettings,
+    QgsPointXY,
+    QgsProject,
+    QgsProperty,
+    QgsPropertyCollection,
+    QgsRenderContext,
+    QgsSvgMarkerSymbolLayer,
+    QgsVectorLayer,
+    QgsVectorLayerSimpleLabeling,
+)
 import math
 # IMPORT OTHER
 
